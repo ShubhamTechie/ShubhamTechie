@@ -74,7 +74,7 @@ An AI-enabled Java backend starter that accepts text knowledge, splits it into c
 
 **Planned / scaffolded stack:** Java 21, Spring Boot 4.2, Spring AI 2.1, OpenAI chat and embedding models, PostgreSQL, pgvector, and Docker Compose.
 
-**Current status:** Initial scaffold committed; local build, provider integration, and automated tests still need to be completed and verified.
+**Current status:** Initial implementation committed; GitHub Actions Maven build and unit tests pass on Java 21. Live LLM + pgvector integration and local end-to-end testing are still pending.
 
 - [Project source and setup guide](https://github.com/ShubhamTechie/Java_Fullstack_Ai/tree/programs/projects/spring-ai-rag-assistant)
 
