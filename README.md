@@ -4,12 +4,12 @@
 
 I’m a backend-focused software developer from India who enjoys designing and building reliable, maintainable server-side applications. My primary area of interest is the Java ecosystem, especially **Java, Spring Boot, RESTful APIs, and microservice-based application development**.
 
-I have worked on projects across **Digital Banking, Insurance, and EdTech**, which has helped me understand different business domains and the backend workflows behind them. I enjoy breaking down business requirements, designing APIs, working with databases, and exploring ways to make applications more scalable, secure, and maintainable.
+I have explored backend application development across **Digital Banking, Insurance, and EdTech** domains. I enjoy translating business requirements into APIs and services, working with relational databases, and understanding how distributed components communicate and recover from failures.
 
 - 🔭 **Focus:** Java backend development and microservices
 - 🧩 **Project domains:** Digital Banking, Insurance, and EdTech
-- 🌱 **Currently exploring:** AWS, React, TypeScript, and AI/LLM integration
-- 💬 **Ask me about:** Java, Spring Boot, REST APIs, Microservices, SQL, and backend application design
+- 🌱 **Currently exploring:** AWS, React, TypeScript, and AI/LLM integration with Spring AI
+- 💬 **Ask me about:** Java, Spring Boot, REST APIs, Microservices, SQL, Kafka, and backend application design
 - 📫 **Email:** [shubham.sahu.techie@gmail.com](mailto:shubham.sahu.techie@gmail.com)
 
 ---
@@ -17,17 +17,15 @@ I have worked on projects across **Digital Banking, Insurance, and EdTech**, whi
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-- **Java** (including Java 8 features)
+- **Java** (including Java 8+ language features)
 - HTML and CSS
 
 ### Backend Development
-- Spring Boot
-- Spring MVC
-- Spring Security
+- Spring Boot and Spring MVC
+- Spring Security and JWT concepts
 - RESTful API development
 - Microservices architecture
-- Hibernate and JPA
-- JWT-based authentication
+- Hibernate and Spring Data JPA
 - Maven
 
 ### Databases and Messaging
@@ -35,13 +33,14 @@ I have worked on projects across **Digital Banking, Insurance, and EdTech**, whi
 - PostgreSQL
 - MongoDB
 - Apache Kafka
+- Redis
 
 ### DevOps, Cloud and Infrastructure
 - Git and GitHub
-- Docker
+- Docker and Docker Compose
 - Jenkins and CI/CD concepts
 - AWS EC2
-- Kubernetes
+- Kubernetes (learning / hands-on exposure)
 
 ### Testing and Developer Tools
 - JUnit
@@ -49,47 +48,50 @@ I have worked on projects across **Digital Banking, Insurance, and EdTech**, whi
 - Swagger / OpenAPI
 - IntelliJ IDEA
 
-### Currently Exploring
-- AWS cloud services and deployment
-- React and TypeScript
-- AI-powered backend features, LLM integration, and Retrieval-Augmented Generation (RAG)
+### AI Engineering — Currently Building
+- Spring AI
+- LLM integration and prompt design
+- Embeddings and vector search
+- Retrieval-Augmented Generation (RAG)
+- PostgreSQL with pgvector
 
 ---
 
-## 🚀 Project Experience
-
-I enjoy applying backend engineering concepts to different business use cases. My project work spans the following domains:
+## 🚀 Featured Projects
 
 ### 1. Digital Banking System
-A Java backend project focused on digital banking workflows and service-oriented application design.
+A Java 17 and Spring Boot microservices project covering account management, money transfers, transaction state management, rule-based fraud checks, OTP verification, payment order creation, and event-driven notifications.
 
-**Areas of focus:** Java, Spring Boot, Microservices, REST APIs, database integration, and distributed-system components.
+**Technical areas:** Spring Boot 3, Spring Cloud Gateway, OpenFeign, Kafka, Redis, MySQL, Spring Data JPA, Docker Compose, and Razorpay.
 
-🔗 [View Digital Banking System on GitHub](https://github.com/ShubhamTechie/Digital-Banking-System/tree/digi)
+**Engineering concepts:** API Gateway routing and rate limiting, asynchronous event choreography, transaction lifecycle management, OTP expiry, fraud rules, and compensation/refund workflows.
 
-### 2. Insurance Management System
-An application in the insurance domain, giving me exposure to backend workflows and business-oriented application development.
+- [Source code — digi branch](https://github.com/ShubhamTechie/Digital-Banking-System/tree/digi)
+- [Architecture and transaction sequence](https://github.com/ShubhamTechie/Digital-Banking-System/blob/digi/docs/architecture.md)
 
-**Areas of focus:** Java backend development, REST API design, persistence, and domain-driven business workflows.
+### 2. Spring AI RAG Knowledge Assistant
+An AI-enabled Java backend starter that accepts text knowledge, splits it into chunks, stores embeddings in PostgreSQL/pgvector, retrieves relevant context, and generates grounded answers through an LLM.
 
-### 3. EdTech / NSDC Project
-Project experience in the education and skill-development domain, involving application workflows and backend functionality.
+**Planned / scaffolded stack:** Java 21, Spring Boot 4.2, Spring AI 2.1, OpenAI chat and embedding models, PostgreSQL, pgvector, and Docker Compose.
 
-**Areas of focus:** Backend services, API integration, and data management.
+**Current status:** Initial scaffold committed; local build, provider integration, and automated tests still need to be completed and verified.
 
-> Project descriptions above are intentionally kept at domain level. I’ll add detailed features, architecture diagrams, and technology-specific implementation notes as each repository is documented.
+- [Project source and setup guide](https://github.com/ShubhamTechie/Java_Fullstack_Ai/tree/programs/projects/spring-ai-rag-assistant)
+
+### 3. Insurance and EdTech Projects
+I have also worked on project use cases in the Insurance and EdTech / skill-development domains. I am preparing separate repository documentation with verified feature lists, architecture, setup instructions, and API details.
 
 ---
 
-## 🧠 What I’m Interested In
+## 🧠 Engineering Interests
 
-- Building clean, maintainable Java applications
-- Designing REST APIs and microservice-based systems
-- Secure authentication and authorization
-- Database design and persistence
-- Event-driven communication with Apache Kafka
-- Containerization and CI/CD workflows
-- Exploring practical AI capabilities in backend applications
+- Designing maintainable Java services and REST APIs
+- Microservice communication and event-driven workflows
+- Authentication, authorization, and secure API design
+- Relational database modelling and persistence
+- Kafka messaging and distributed transaction patterns
+- Containerization, CI/CD, and cloud deployment
+- Practical AI features using Spring AI, embeddings, and RAG
 
 ---
 
