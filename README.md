@@ -1,130 +1,106 @@
-# Hi, I'm Shubham Sahu 👋
+<!-- Profile README for github.com/ShubhamTechie -->
 
-### Java Backend Developer | Spring Boot | Microservices | REST APIs
+<div align="center">
 
-I’m a backend-focused software developer from India who enjoys designing and building reliable, maintainable server-side applications. My primary area of interest is the Java ecosystem, especially **Java, Spring Boot, RESTful APIs, and microservice-based application development**.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1d4ed8,100:06b6d4&height=190&section=header&text=SHUBHAM%20SAHU&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=JAVA%20BACKEND%20DEVELOPER%20%7C%20MICROSERVICES%20%7C%20AI%20INTEGRATION&descSize=14&descAlignY=60&animation=fadeIn" alt="Shubham Sahu profile banner" />
 
-I have explored backend application development across **Digital Banking, Insurance, and EdTech** domains. I enjoy translating business requirements into APIs and services, working with relational databases, and understanding how distributed components communicate and recover from failures.
+<a href="https://github.com/ShubhamTechie"><img src="https://img.shields.io/badge/GitHub-ShubhamTechie-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/shubham-sahu-640790134"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:shubham.sahu.techie@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.leetcode.com/shubham_sahu_108"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
-- 🔭 **Focus:** Java backend development and microservices
-- 🧩 **Project domains:** Digital Banking, Insurance, and EdTech
-- 🌱 **Currently exploring:** AWS, React, TypeScript, and AI/LLM integration with Spring AI
-- 💬 **Ask me about:** Java, Spring Boot, REST APIs, Microservices, SQL, Kafka, and backend application design
-- 📫 **Email:** [shubham.sahu.techie@gmail.com](mailto:shubham.sahu.techie@gmail.com)
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+reliable+Java+backend+systems;Exploring+microservices+and+event-driven+architecture;Turning+practical+problems+into+working+software" alt="Typing introduction" />
 
-## 🛠️ Technical Skills
-
-### Programming Languages
-- **Java** (including Java 8+ language features)
-- HTML and CSS
-
-### Backend Development
-- Spring Boot and Spring MVC
-- Spring Security and JWT concepts
-- RESTful API development
-- Microservices architecture
-- Hibernate and Spring Data JPA
-- Maven
-
-### Databases and Messaging
-- MySQL
-- PostgreSQL
-- MongoDB
-- Apache Kafka
-- Redis
-
-### DevOps, Cloud and Infrastructure
-- Git and GitHub
-- Docker and Docker Compose
-- Jenkins and CI/CD concepts
-- AWS EC2
-- Kubernetes (learning / hands-on exposure)
-
-### Testing and Developer Tools
-- JUnit
-- Postman
-- Swagger / OpenAPI
-- IntelliJ IDEA
-
-### AI Engineering — Currently Building
-- Spring AI
-- LLM integration and prompt design
-- Embeddings and vector search
-- Retrieval-Augmented Generation (RAG)
-- PostgreSQL with pgvector
+</div>
 
 ---
+
+## 👋 About Me
+
+I'm **Shubham Sahu**, a backend-focused software developer from India interested in building reliable, maintainable applications with the Java ecosystem.
+
+My project experience spans **Digital Banking, Insurance, and EdTech** use cases. I enjoy translating business workflows into APIs and services, working with relational databases, and learning how distributed components communicate and handle failures.
+
+- 🔭 **Current focus:** Java, Spring Boot, REST APIs, and backend architecture
+- 🏗️ **Project domains:** Digital Banking · Insurance · EdTech
+- 🤖 **Exploring:** Spring AI, LLM integration, embeddings, and Retrieval-Augmented Generation (RAG)
+- ☁️ **Learning:** AWS, containers, CI/CD, and cloud-native development
+- 💬 **Topics:** Java, Spring Boot, SQL, API design, microservices, Kafka, and backend engineering
+- 📫 **Reach me:** [shubham.sahu.techie@gmail.com](mailto:shubham.sahu.techie@gmail.com)
+
+## 🧰 Technology Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,mongodb,redis,kafka,docker,aws,git,github,idea,postman&perline=7" alt="Technology stack icons" />
+
+</div>
+
+**Backend:** Java · Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · REST APIs · Maven
+
+**Data & Messaging:** MySQL · PostgreSQL · MongoDB · Redis · Apache Kafka
+
+**Tools & Infrastructure:** Git · GitHub Actions · Docker · Docker Compose · Jenkins · AWS EC2 · IntelliJ IDEA · Postman · Swagger/OpenAPI
+
+**AI exploration:** Spring AI · LLM integration · Embeddings · Vector search · RAG · pgvector
 
 ## 🚀 Featured Projects
 
 ### 1. Digital Banking System
-A Java 17 and Spring Boot microservices project covering account management, money transfers, transaction state management, rule-based fraud checks, OTP verification, payment order creation, and event-driven notifications.
+A Java/Spring Boot microservices project exploring account management, money transfers, transaction lifecycle management, OTP verification, rule-based fraud checks, payment workflows, and event-driven notifications.
 
-**Technical areas:** Spring Boot 3, Spring Cloud Gateway, OpenFeign, Kafka, Redis, MySQL, Spring Data JPA, Docker Compose, and Razorpay.
+**Stack:** Java 17 · Spring Boot 3 · Spring Cloud Gateway · OpenFeign · Kafka · Redis · MySQL · Docker Compose
 
-**Engineering concepts:** API Gateway routing and rate limiting, asynchronous event choreography, transaction lifecycle management, OTP expiry, fraud rules, and compensation/refund workflows.
-
-- [Source code — digi branch](https://github.com/ShubhamTechie/Digital-Banking-System/tree/digi)
-- [Architecture and transaction sequence](https://github.com/ShubhamTechie/Digital-Banking-System/blob/digi/docs/architecture.md)
+- [View source code — digi branch](https://github.com/ShubhamTechie/Digital-Banking-System/tree/digi)
+- [Read architecture and transaction flow](https://github.com/ShubhamTechie/Digital-Banking-System/blob/digi/docs/architecture.md)
 
 ### 2. Spring AI RAG Knowledge Assistant
-An AI-enabled Java backend starter that accepts text knowledge, splits it into chunks, stores embeddings in PostgreSQL/pgvector, retrieves relevant context, and generates grounded answers through an LLM.
+A Java backend project exploring document/text ingestion, chunking, embeddings, vector retrieval, and context-grounded question answering.
 
-**Planned / scaffolded stack:** Java 21, Spring Boot 4.2, Spring AI 2.1, OpenAI chat and embedding models, PostgreSQL, pgvector, and Docker Compose.
+**Planned/scaffolded stack:** Java 21 · Spring Boot · Spring AI · PostgreSQL · pgvector · Docker
 
-**Current status:** Initial implementation committed; GitHub Actions Maven build and unit tests pass on Java 21. Live LLM + pgvector integration and local end-to-end testing are still pending.
+**Status:** Initial implementation and automated build checks are in place. Live LLM + pgvector integration and end-to-end verification remain in progress.
 
-- [Project source and setup guide](https://github.com/ShubhamTechie/Java_Fullstack_Ai/tree/programs/projects/spring-ai-rag-assistant)
+- [Explore the project](https://github.com/ShubhamTechie/Java_Fullstack_Ai/tree/programs/projects/spring-ai-rag-assistant)
 
-### 3. Insurance and EdTech Projects
-I have also worked on project use cases in the Insurance and EdTech / skill-development domains. I am preparing separate repository documentation with verified feature lists, architecture, setup instructions, and API details.
-
----
+### 3. Insurance & EdTech Applications
+Additional project work in insurance and education/skill-development domains. Repository documentation and verified feature details are being organized.
 
 ## 🧠 Engineering Interests
 
 - Designing maintainable Java services and REST APIs
 - Microservice communication and event-driven workflows
 - Authentication, authorization, and secure API design
-- Relational database modelling and persistence
-- Kafka messaging and distributed transaction patterns
-- Containerization, CI/CD, and cloud deployment
-- Practical AI features using Spring AI, embeddings, and RAG
+- Relational data modelling and persistence
+- Messaging, reliability, and distributed transaction patterns
+- Automated testing, CI/CD, and containerization
+- Practical AI features using embeddings and retrieval
 
----
+## 📈 GitHub Overview
 
-## 🤝 Connect With Me
+<div align="center">
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/shubham-sahu-640790134" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shubham.sahu.techie@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-informational?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-  <a href="https://github.com/ShubhamTechie" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.leetcode.com/shubham_sahu_108" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  </a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShubhamTechie&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamTechie&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 
----
+<br/>
 
-## 📊 GitHub Overview
+<img width="70%" src="https://streak-stats.demolab.com?user=ShubhamTechie&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShubhamTechie&show_icons=true&hide_border=true&rank_icon=github" alt="Shubham's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamTechie&layout=compact&hide_border=true" alt="Most used languages" />
-</p>
+</div>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=ShubhamTechie&hide_border=true" alt="GitHub contribution streak" />
-</p>
+## 🤝 Let's Connect
 
----
+<div align="center">
 
-*I believe in continuous learning, writing understandable code, and improving through building real-world projects.*
+<a href="https://www.linkedin.com/in/shubham-sahu-640790134"><img src="https://img.shields.io/badge/LinkedIn-Shubham%20Sahu-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:shubham.sahu.techie@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.leetcode.com/shubham_sahu_108"><img src="https://img.shields.io/badge/LeetCode-Shubham-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+<br/>
+
+*Build thoughtfully. Test thoroughly. Keep learning.*
+
+</div>
