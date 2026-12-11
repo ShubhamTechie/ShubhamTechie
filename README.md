@@ -21,10 +21,10 @@
 
 I'm **Shubham Sahu**, a backend-focused software developer from India interested in building reliable, maintainable applications with the Java ecosystem.
 
-My project experience spans **Digital Banking, Insurance, and EdTech** use cases. I enjoy translating business workflows into APIs and services, working with relational databases, and learning how distributed components communicate and handle failures.
+My experience includes enterprise backend systems across **Banking, Insurance, and EdTech** domains. I enjoy translating business workflows into APIs and services, working with relational databases, and building distributed components that communicate reliably.
 
 - 🔭 **Current focus:** Java, Spring Boot, REST APIs, and backend architecture
-- 🏗️ **Project domains:** Digital Banking · Insurance · EdTech
+- 🏗️ **Domain experience:** Banking · Insurance · EdTech
 - 🤖 **Exploring:** Spring AI, LLM integration, embeddings, and Retrieval-Augmented Generation (RAG)
 - ☁️ **Learning:** AWS, containers, CI/CD, and cloud-native development
 - 💬 **Topics:** Java, Spring Boot, SQL, API design, microservices, Kafka, and backend engineering
@@ -40,13 +40,13 @@ My project experience spans **Digital Banking, Insurance, and EdTech** use cases
 
 **Backend:** Java · Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · REST APIs · Maven
 
-**Data & Messaging:** MySQL · PostgreSQL · MongoDB · Redis · Apache Kafka
+**Data & Messaging:** MySQL · PostgreSQL · Oracle · MongoDB · Redis · Apache Kafka
 
-**Tools & Infrastructure:** Git · GitHub Actions · Docker · Docker Compose · Jenkins · AWS EC2 · IntelliJ IDEA · Postman · Swagger/OpenAPI
+**Tools & Infrastructure:** Git · GitHub Actions · Docker · Docker Compose · Jenkins · AWS · IntelliJ IDEA · Postman · Swagger/OpenAPI
 
 **AI exploration:** Spring AI · LLM integration · Embeddings · Vector search · RAG · pgvector
 
-## 🚀 Featured Projects
+## 🚀 Personal Projects
 
 ### 1. Digital Banking System
 A Java/Spring Boot microservices project exploring account management, money transfers, transaction lifecycle management, OTP verification, rule-based fraud checks, payment workflows, and event-driven notifications.
@@ -65,8 +65,41 @@ A Java backend project exploring document/text ingestion, chunking, embeddings, 
 
 - [Explore the project](https://github.com/ShubhamTechie/Java_Fullstack_Ai/tree/programs/projects/spring-ai-rag-assistant)
 
-### 3. Insurance & EdTech Applications
-Additional project work in insurance and education/skill-development domains. Repository documentation and verified feature details are being organized.
+## 💼 Professional Project Experience
+
+The following projects represent my professional backend development experience. The descriptions focus on project domains, responsibilities, and technologies; employer names and confidential implementation details are intentionally omitted.
+
+### 1. NSDC — National Skill Development Platform
+Enterprise EdTech platform supporting course management, certification, apprenticeship, assessment, and partner/user onboarding workflows.
+
+- Developed Spring Boot microservices for core platform modules.
+- Built secure REST APIs using Spring Security, JWT, and OAuth2.
+- Implemented Kafka-based event-driven communication for notifications and asynchronous processing.
+- Worked on PostgreSQL query optimization, Redis caching, and API performance improvements.
+- Supported Docker-based deployments and CI/CD workflows.
+
+**Tech Stack:** Java 17 · Spring Boot · Spring Cloud · Microservices · Apache Kafka · PostgreSQL · Redis · Docker · Kubernetes · AWS · Spring Security · JWT · OAuth2 · Jenkins · GitHub Actions
+
+### 2. UCHIT — Insurance Policy & Nominee Management System
+Insurance backend system covering policy, nominee, customer, and claim management workflows.
+
+- Developed Spring Boot microservices for policy, nominee, customer, and claim management.
+- Built REST APIs and integrated Aadhaar/PAN verification services.
+- Implemented Kafka-based asynchronous notifications and policy events.
+- Improved SQL queries and database operations using MySQL.
+- Implemented authentication using Spring Security and JWT; containerized services using Docker.
+
+**Tech Stack:** Java 11 · Spring Boot · Microservices · Apache Kafka · Spring Security · JWT · MySQL · Docker · AWS EC2 · Jenkins · JUnit · Mockito
+
+### 3. Axis Bank — Banking Payment & Customer Services
+Banking application supporting customer onboarding, beneficiary management, account validation, and transaction history.
+
+- Developed and enhanced Spring Boot REST APIs for banking workflows.
+- Worked on existing Java microservices by implementing features, fixing bugs, and improving application performance.
+- Developed database queries using Oracle SQL and Spring Data JPA.
+- Participated in code reviews, unit testing, API testing, and CI/CD releases.
+
+**Tech Stack:** Java 8 · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · REST APIs · Oracle SQL · Maven · Git · Jenkins · JUnit · Postman
 
 ## 🧠 Engineering Interests
 
