@@ -34,7 +34,7 @@ My experience includes enterprise backend systems across **Banking, Insurance, a
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,mongodb,redis,kafka,docker,aws,git,github,idea,postman&perline=7" alt="Technology stack icons" />
+<img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,maven,mysql,postgres,mongodb,redis,kafka,docker,aws,git,github,idea,postman&perline=7" alt="Technology stack icons" />
 
 </div>
 
@@ -44,7 +44,7 @@ My experience includes enterprise backend systems across **Banking, Insurance, a
 
 **Tools & Infrastructure:** Git · GitHub Actions · Docker · Docker Compose · Jenkins · AWS · IntelliJ IDEA · Postman · Swagger/OpenAPI
 
-**AI exploration:** Spring AI · LLM integration · Embeddings · Vector search · RAG · pgvector
+**AI & LLM Engineering (Exploring):** Python · FastAPI · LLM integration · LangChain · LangGraph · RAG · Embeddings · Vector search · Spring AI · pgvector
 
 ## 🚀 Personal Projects
 
